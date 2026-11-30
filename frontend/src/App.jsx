@@ -256,21 +256,6 @@ export default function App() {
             </Routes>
           )}
         </main>
-
-        {/* Clean Modern Status Footer */}
-        <footer className="border-t border-app-border bg-app-sidebar/70 px-6 py-3 text-xs text-app-muted flex flex-wrap items-center justify-between gap-3">
-          <div className="flex items-center space-x-2">
-            <span className="font-semibold text-slate-300">FlashFlood-AI Early Warning Platform</span>
-            <span>&bull;</span>
-            <span>Ministry of Home Affairs (MHA) &bull; SIH26192</span>
-          </div>
-
-          <div className="flex items-center space-x-3 text-app-subtle">
-            <span>Ensemble Random Forest Engine: <strong className="text-emerald-400 font-medium">R² 0.942</strong></span>
-            <span>&bull;</span>
-            <span>Team: <strong className="text-slate-300">DeepCoders</strong></span>
-          </div>
-        </footer>
       </div>
     </div>
   );
