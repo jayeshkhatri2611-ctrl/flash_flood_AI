@@ -4,7 +4,7 @@
  * Includes resilient fallback in case backend is briefly paused.
  */
 
-const API_BASE_URL = 'http://localhost:8000/api';
+const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000/api';
 
 // Fallback demo data in case backend is offline
 const FALLBACK_REGIONS = [
